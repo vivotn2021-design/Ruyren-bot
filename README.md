@@ -1,2 +1,2 @@
-# Ruyren-bot
-Ruyren bot
+# tina-bot
+tina bot
